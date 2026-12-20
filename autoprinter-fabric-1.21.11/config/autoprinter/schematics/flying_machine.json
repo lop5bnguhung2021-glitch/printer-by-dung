@@ -1,0 +1,148 @@
+{
+  "format": "schembuilder_v1",
+  "name": "Máy bay Piston 2 chiều",
+  "id": "flying_machine",
+  "origin": {
+    "x": -2,
+    "y": 0,
+    "z": -1
+  },
+  "blocks": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "block": "minecraft:stone_bricks",
+      "properties": {}
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 1,
+      "block": "minecraft:stone_bricks",
+      "properties": {}
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "z": 1,
+      "block": "minecraft:redstone_lamp",
+      "properties": {}
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "z": 1,
+      "block": "minecraft:redstone_lamp",
+      "properties": {}
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "block": "minecraft:observer",
+      "properties": {
+        "facing": "west"
+      }
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 0,
+      "block": "minecraft:sticky_piston",
+      "properties": {
+        "facing": "east"
+      }
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 0,
+      "block": "minecraft:slime_block",
+      "properties": {}
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 0,
+      "block": "minecraft:slime_block",
+      "properties": {}
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "z": 1,
+      "block": "minecraft:slime_block",
+      "properties": {}
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "z": 1,
+      "block": "minecraft:sticky_piston",
+      "properties": {
+        "facing": "west"
+      }
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "z": 1,
+      "block": "minecraft:slime_block",
+      "properties": {}
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "block": "minecraft:slime_block",
+      "properties": {}
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 1,
+      "block": "minecraft:slime_block",
+      "properties": {}
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": 0,
+      "block": "minecraft:observer",
+      "properties": {
+        "facing": "east"
+      }
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 0,
+      "block": "minecraft:honey_block",
+      "properties": {}
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "z": 1,
+      "block": "minecraft:piston",
+      "properties": {
+        "facing": "south"
+      }
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "z": 1,
+      "block": "minecraft:redstone_block",
+      "properties": {}
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "z": 0,
+      "block": "minecraft:glass",
+      "properties": {}
+    }
+  ]
+}

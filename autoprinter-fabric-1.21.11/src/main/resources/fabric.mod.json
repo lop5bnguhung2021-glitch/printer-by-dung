@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "autoprinter",
+  "version": "${version}",
+  "name": "Auto Printer",
+  "description": "Tự động đặt block theo schematic trong phạm vi 3.0 block với hướng Piston, Observer, Dispenser, Repeater chuẩn. Mở menu bằng Shift phải.",
+  "authors": ["Auto Printer Studio"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.autoprinter.AutoPrinterClient"
+    ]
+  },
+  "mixins": [
+    "autoprinter.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
